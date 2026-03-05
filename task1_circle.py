@@ -2,7 +2,16 @@
 import math
 
 # Функция для вычисления площади круга
-def calculate_circle_area(radius):
+def calculate_circle_area(radius: float) -> float:
+    """
+    Вычисляет площадь круга по радиусу.
+
+    Параметры:
+        radius (float): Радиус круга.
+
+    Возвращает:
+        float: Площадь круга.
+    """
     # Формула площади круга: π * r²
     return math.pi * radius ** 2
 
