@@ -1,6 +1,7 @@
 # Импортируем модуль math, чтобы использовать число π (pi)
 import math
 
+
 # Функция для вычисления площади круга
 def calculate_circle_area(radius: float) -> float:
     """
